@@ -2,6 +2,8 @@
 
 Für die BG Umzug und Reinigung GmbH habe ich die Website und die interne Anfragenverwaltung entwickelt. Wer einen Umzug oder eine Reinigung plant, kann den Auftrag direkt auf der Website beschreiben. Das Team sieht anschließend, welche Anfragen noch eine Rückmeldung brauchen.
 
+**Erste dokumentierte Version** · 17. September 2026
+
 [Zur Website](https://bg-auf-zack.de/) · [Read in English](README.md)
 
 ## Eingesetzte Technologien

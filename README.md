@@ -2,6 +2,8 @@
 
 I built the German-language website and staff dashboard for BG Umzug und Reinigung GmbH, a moving and cleaning company. Customers use the site to describe a job. The team uses the dashboard to see which enquiries still need a response.
 
+**First documented version** · 17 September 2026
+
 [Visit the live website](https://bg-auf-zack.de/) · [Auf Deutsch lesen](README.de.md)
 
 ## Tech stack
