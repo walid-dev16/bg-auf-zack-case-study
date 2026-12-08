@@ -4,6 +4,15 @@ I built the German-language website and staff dashboard for BG Umzug und Reinigu
 
 [Visit the live website](https://bg-auf-zack.de/) · [Auf Deutsch lesen](README.de.md)
 
+## Tech stack
+
+| Area | Technologies | How I used them |
+| --- | --- | --- |
+| Frontend | JavaScript, React, React Router, CSS, Vite | React renders the customer forms and staff dashboard, React Router handles navigation, and CSS adapts the layout to phones and desktops. Vite builds the frontend for deployment. |
+| Backend | Node.js, Express | The API validates form submissions and handles updates to each enquiry’s status. |
+| Database | PostgreSQL | Stores enquiries and their current status so staff can pick up where they left off. |
+| Deployment | Docker Compose, Nginx | Compose runs the frontend, API and database as separate services. Nginx serves the frontend and forwards API requests to Express. |
+
 ![BG auf Zack homepage with the company vehicle and a button to request a free quote.](images/home.webp)
 
 ## Requesting a quote
@@ -14,16 +23,10 @@ A move and a window-cleaning job need different details. The quote form asks cus
 
 ## Following up in the staff dashboard
 
-The team sees quote requests and general enquiries in a single inbox. A staff member can filter for new requests, open one to read the job description and mark it as contacted. When a customer calls back, staff can find the same request by name, contact details or service and update its status.
+Staff sign in to a shared inbox for quote requests and general enquiries. The server checks their session before returning customer details. A staff member can filter for new requests, open one to read the job description and mark it as contacted. When a customer calls back, staff can find the same request by name, contact details or service and update its status.
 
 The screenshot below comes from a local demo. All people, contact details, enquiries and visit counts shown are fictional.
 
 ![Local staff dashboard showing three fictional enquiries marked new, in progress and completed.](images/dashboard.webp)
-
-## Implementation
-
-- **Customer and staff interfaces** — React, React Router and Vite. The two forms share a submission flow and retain the distinction between an enquiry and a quote.
-- **Request handling** — Node.js and Express validate submissions. PostgreSQL stores each request and its current status so the team can return to it later.
-- **Staff access** — Staff sign in to view customer details and update requests. The server checks the staff session when it serves the dashboard data.
 
 Project by [Walid Rafiq](https://github.com/walid-dev16).
